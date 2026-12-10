@@ -29,6 +29,11 @@
   </style>
 </head>
 <body>
+<script>
+  if (window.location.hash || window.location.search) {
+    window.location.replace("vaidoos://auth/callback" + window.location.search + window.location.hash);
+  }
+</script>
   <div class="card">
     <h1>Vaidoos — ڤايدوس</h1>
     <p>الصفحة التعريفية الرسمية لتطبيق Vaidoos.</p>
